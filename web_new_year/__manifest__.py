@@ -16,6 +16,8 @@ in golden glitter, forms, sparkles and falls away. A short show plays a few time
 * Stops while the browser tab is hidden and for users who asked for less motion.
 """,
     "author": "Softweb Smart Solution",
+    "website": "https://www.softweb.lk",
+    "support": "info@softweb.lk",
     "license": "LGPL-3",
     "depends": ["web"],
     "images": ["static/description/main_screenshot.png"],
