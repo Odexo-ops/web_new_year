@@ -1,4 +1,4 @@
-/* New Year fireworks for Odoo 19 (Iconnix).
+/* New Year fireworks for Odoo 20 (Iconnix).
  *
  * A short show plays a few times a minute: rockets go up and burst into coloured sparks, and the
  * year appears in golden glitter (it forms, sparkles, then falls away).
@@ -9,7 +9,7 @@
 import { _t } from "@web/core/l10n/translation";
 import { browser } from "@web/core/browser/browser";
 import { registry } from "@web/core/registry";
-import { Component, onMounted, onWillUnmount, useState } from "@odoo/owl";
+import { Component, onMounted, onWillUnmount, proxy } from "@odoo/owl";
 
 const STORAGE_KEY = "odoo.web_new_year.on";
 const SHOW_EVERY_MS = 20000; // 3 shows a minute
@@ -620,13 +620,13 @@ function writeSetting(value) {
     }
 }
 
-/** The fireworks button in the top bar: on / off (remembered in this browser). */
+/** The fireworks button in the top bar: on / off (remembered in this browser).
+ * Odoo 20 (Owl 3): no static props, proxy instead of useState, `this.` in the template. */
 export class NewYearToggle extends Component {
     static template = "web_new_year.NewYearToggle";
-    static props = {};
 
     setup() {
-        this.state = useState({ on: readSetting() });
+        this.state = proxy({ on: readSetting() });
         onMounted(() => {
             if (this.state.on) {
                 fireworksEngine.start();

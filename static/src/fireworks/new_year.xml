@@ -2,9 +2,9 @@
 <templates xml:space="preserve">
     <t t-name="web_new_year.NewYearToggle">
         <div class="o_web_new_year_toggle d-flex align-items-center">
-            <button type="button" class="btn btn-link px-2" t-att-title="title"
-                    t-att-aria-pressed="state.on ? 'true' : 'false'" t-on-click="toggle">
-                <span class="o_web_new_year_icon" t-att-class="state.on ? 'o_web_new_year_on' : 'o_web_new_year_off'">🎆</span>
+            <button type="button" class="btn btn-link px-2" t-att-title="this.title" t-att-aria-label="this.title"
+                    t-att-aria-pressed="this.state.on ? 'true' : 'false'" t-on-click="() => this.toggle()">
+                <span class="o_web_new_year_icon" t-att-class="this.state.on ? 'o_web_new_year_on' : 'o_web_new_year_off'">🎆</span>
             </button>
         </div>
     </t>
