@@ -15,9 +15,10 @@ in golden glitter, forms, sparkles and falls away. A short show plays a few time
 * The year is worked out by itself: in December it shows the coming year.
 * Stops while the browser tab is hidden and for users who asked for less motion.
 """,
-    "author": "Iconnix",
+    "author": "Softweb Smart Solution",
     "license": "LGPL-3",
     "depends": ["web"],
+    "images": ["static/description/main_screenshot.png"],
     "assets": {
         "web.assets_backend": [
             "web_new_year/static/src/fireworks/*",
