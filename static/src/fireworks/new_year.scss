@@ -1,0 +1,15 @@
+.o_web_new_year {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 9998;
+    pointer-events: none; // never in the way of a click
+}
+.o_web_new_year_toggle .btn {
+    color: inherit;
+    line-height: 1;
+    .o_web_new_year_icon { font-size: 1.15rem; display: inline-block; transition: transform .3s, opacity .2s, filter .2s; }
+    .o_web_new_year_off { opacity: .4; filter: grayscale(1); }
+    &:hover .o_web_new_year_on { transform: scale(1.2) rotate(-10deg); }
+}
